@@ -34,6 +34,16 @@
       "app": "net.ramix.sidecut",
       "file": "packages/net.ramix.edgeback.net.ramix.sidecut-0.1.0.json",
       "sha256": "e2db0a5c245a2da896742ee26c0eb7c92b41b3d4e8b64268179bb56d6a87e926"
+    },
+    {
+      "id": "net.ramix.springpet",
+      "name": "SpringPet",
+      "version": "0.1.0",
+      "author": "Ramix",
+      "description": "Tiny animated tabby on your Home Screen. No touch interception. Experimental.",
+      "section": "Home Screen",
+      "file": "packages/net.ramix.springpet-0.1.0.json",
+      "sha256": "943a8126fea88ccb1eddbdeb51d01764a02efab0c3f2c0ddc895ddff99c12af2"
     }
   ]
 }
