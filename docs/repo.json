@@ -1,0 +1,39 @@
+{
+  "name": "Ramix Tweaks",
+  "description": "Local experimental UIKit tweaks",
+  "packages": [
+    {
+      "id": "net.ramix.edgeback.com.apple.preferences",
+      "name": "EdgeBack · Settings",
+      "version": "0.1.0",
+      "author": "Ramix",
+      "description": "Native right-edge back gesture for UIKit navigation. Experimental.",
+      "section": "Navigation",
+      "app": "com.apple.Preferences",
+      "file": "packages/net.ramix.edgeback.com.apple.preferences-0.1.0.json",
+      "sha256": "ddf84364c27e410fa71f95cd474bfb13b963086ec088990cbe7202868701bc00"
+    },
+    {
+      "id": "net.ramix.edgeback.com.apple.documentsapp",
+      "name": "EdgeBack · Files",
+      "version": "0.1.0",
+      "author": "Ramix",
+      "description": "Native right-edge back gesture for UIKit navigation. Experimental.",
+      "section": "Navigation",
+      "app": "com.apple.DocumentsApp",
+      "file": "packages/net.ramix.edgeback.com.apple.documentsapp-0.1.0.json",
+      "sha256": "ad58ac367ca15afda39bc9f87eb3f299bf5e21aba70f20a250eb071ff6d2a95d"
+    },
+    {
+      "id": "net.ramix.edgeback.net.ramix.sidecut",
+      "name": "EdgeBack · SideCut",
+      "version": "0.1.0",
+      "author": "Ramix",
+      "description": "Native right-edge back gesture for UIKit navigation. Experimental.",
+      "section": "Navigation",
+      "app": "net.ramix.sidecut",
+      "file": "packages/net.ramix.edgeback.net.ramix.sidecut-0.1.0.json",
+      "sha256": "e2db0a5c245a2da896742ee26c0eb7c92b41b3d4e8b64268179bb56d6a87e926"
+    }
+  ]
+}
